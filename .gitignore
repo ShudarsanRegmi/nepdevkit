@@ -1,0 +1,26 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node / JS / React
+node_modules/
+dist/
+build/
+.turbo/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Dart / Flutter
+.dart_tool/
+.packages
+build/
+*.iml
