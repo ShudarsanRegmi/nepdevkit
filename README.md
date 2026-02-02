@@ -1,4 +1,4 @@
-# NepKit
+# NepDevKit
 
 A unified, multi-platform developer toolkit designed to solve Nepal-specific software engineering problems in one place.
 
@@ -23,14 +23,14 @@ The problem is especially severe with **Nepali dates**. Many existing BS-AD libr
 
 ## Our Approach
 
-NepKit aims to solve these problems under one roof with a **Single Source of Truth** architecture:
+NepDevKit aims to solve these problems under one roof with a **Single Source of Truth** architecture:
 
 1. **Centralized, Verified Data (`data/`):** All BS-AD calendar tables, administrative divisions, public holidays, bank directories, tax slabs, and unit conversion factors are maintained as validated JSON datasets in one repository.
 2. **Cross-Language Consistency (`packages/`):** Rather than re-inventing rules differently in every ecosystem, thin and idiomatic libraries are built from the same verified core:
-   - `packages/js` - Core TypeScript/JavaScript library (`@nepkit/core`)
-   - `packages/react` - Accessible React UI components (`@nepkit/react`)
-   - `packages/python` - Python package (`nepkit`)
-   - `packages/dart` - Dart and Flutter packages (`nepkit`, `nepkit_flutter`)
+   - `packages/js` - Core TypeScript/JavaScript library (`@nepdevkit/core`)
+   - `packages/react` - Accessible React UI components (`@nepdevkit/react`)
+   - `packages/python` - Python package (`nepdevkit`)
+   - `packages/dart` - Dart and Flutter packages (`nepdevkit`, `nepdevkit_flutter`)
 3. **Automated Validation (`scripts/`):** Data integrity tests and cross-language generators ensure that every platform stays in sync and date mappings remain accurate.
 
 ---
@@ -74,7 +74,7 @@ NepKit aims to solve these problems under one roof with a **Single Source of Tru
 ## Repository Structure
 
 ```text
-nepkit/
+nepdevkit/
 ├── data/               # Single source of truth (JSON datasets)
 │   ├── calendar/       # BS-AD tables, public holidays, fiscal year rules
 │   ├── geography/      # Provinces, districts, local levels, postal codes, GeoJSON
