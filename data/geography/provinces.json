@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "code": "NP-P1",
+    "name": "Koshi",
+    "nameNp": "कोशी",
+    "capital": "Biratnagar"
+  },
+  {
+    "id": 2,
+    "code": "NP-P2",
+    "name": "Madhesh",
+    "nameNp": "मधेश",
+    "capital": "Janakpur"
+  },
+  {
+    "id": 3,
+    "code": "NP-P3",
+    "name": "Bagmati",
+    "nameNp": "बागमती",
+    "capital": "Hetauda"
+  },
+  {
+    "id": 4,
+    "code": "NP-P4",
+    "name": "Gandaki",
+    "nameNp": "गण्डकी",
+    "capital": "Pokhara"
+  },
+  {
+    "id": 5,
+    "code": "NP-P5",
+    "name": "Lumbini",
+    "nameNp": "लुम्बिनी",
+    "capital": "Deukhuri"
+  },
+  {
+    "id": 6,
+    "code": "NP-P6",
+    "name": "Karnali",
+    "nameNp": "कर्णाली",
+    "capital": "Birendranagar"
+  },
+  {
+    "id": 7,
+    "code": "NP-P7",
+    "name": "Sudurpashchim",
+    "nameNp": "सुदूरपश्चिम",
+    "capital": "Godawari"
+  }
+]
