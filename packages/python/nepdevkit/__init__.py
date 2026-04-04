@@ -20,6 +20,15 @@ from .geography import (
     get_local_levels_by_district,
     get_provinces,
 )
+from .numbers import (
+    DigitLocale,
+    LandAreaHill,
+    LandAreaTerai,
+    format_nepali_number,
+    number_to_words,
+    to_devanagari_digits,
+    to_latin_digits,
+)
 
 __all__ = [
     "BS_MAX_YEAR",
@@ -30,14 +39,21 @@ __all__ = [
     "NEPAL_UTC_OFFSET_MINUTES",
     "BsDate",
     "CalendarDayMeta",
+    "DigitLocale",
     "District",
+    "LandAreaHill",
+    "LandAreaTerai",
     "LocalLevel",
     "LocalLevelType",
     "NepalAddress",
     "Province",
+    "format_nepali_number",
     "get_districts_by_province",
     "get_local_levels_by_district",
     "get_provinces",
+    "number_to_words",
     "to_ad",
     "to_bs",
+    "to_devanagari_digits",
+    "to_latin_digits",
 ]

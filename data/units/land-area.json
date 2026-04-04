@@ -1,0 +1,17 @@
+{
+  "baseUnit": "sq_ft",
+  "hill": {
+    "ropaniInSqFt": 5476,
+    "aanaPerRopani": 16,
+    "paisaPerAana": 4,
+    "daamPerPaisa": 4
+  },
+  "terai": {
+    "bighaInSqFt": 72900,
+    "katthaPerBigha": 20,
+    "dhurPerKattha": 20
+  },
+  "metric": {
+    "sqMeterToSqFt": 10.7639104167
+  }
+}
