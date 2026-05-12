@@ -29,6 +29,13 @@ from .numbers import (
     to_devanagari_digits,
     to_latin_digits,
 )
+from .validation import (
+    TelecomCarrier,
+    detect_carrier,
+    is_valid_nepal_phone,
+    is_valid_pan_vat,
+    is_valid_vehicle_plate,
+)
 
 __all__ = [
     "BS_MAX_YEAR",
@@ -47,10 +54,15 @@ __all__ = [
     "LocalLevelType",
     "NepalAddress",
     "Province",
+    "TelecomCarrier",
+    "detect_carrier",
     "format_nepali_number",
     "get_districts_by_province",
     "get_local_levels_by_district",
     "get_provinces",
+    "is_valid_nepal_phone",
+    "is_valid_pan_vat",
+    "is_valid_vehicle_plate",
     "number_to_words",
     "to_ad",
     "to_bs",

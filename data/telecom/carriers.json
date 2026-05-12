@@ -1,0 +1,20 @@
+{
+  "countryCode": "+977",
+  "carriers": [
+    {
+      "code": "NTC",
+      "name": "Nepal Telecom",
+      "mobilePrefixes": ["984", "985", "986", "974", "975", "976"]
+    },
+    {
+      "code": "NCELL",
+      "name": "Ncell Axiata",
+      "mobilePrefixes": ["980", "981", "982", "970"]
+    },
+    {
+      "code": "SMART",
+      "name": "Smart Telecom",
+      "mobilePrefixes": ["961", "962", "988"]
+    }
+  ]
+}

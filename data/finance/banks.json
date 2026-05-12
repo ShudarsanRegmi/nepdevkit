@@ -1,0 +1,12 @@
+{
+  "classA": [
+    { "code": "NABIL", "name": "Nabil Bank Limited", "swift": "NARBNPKA" },
+    { "code": "NIMB", "name": "Nepal Investment Mega Bank Limited", "swift": "NIBLNPKT" },
+    { "code": "SCB", "name": "Standard Chartered Bank Nepal Limited", "swift": "SCBLNPKA" },
+    { "code": "HBL", "name": "Himalayan Bank Limited", "swift": "HIMANPKA" },
+    { "code": "NSBI", "name": "Nepal SBI Bank Limited", "swift": "NSBINPKA" },
+    { "code": "EBL", "name": "Everest Bank Limited", "swift": "EVBLNPKA" },
+    { "code": "NICA", "name": "NIC Asia Bank Limited", "swift": "NICENPKA" },
+    { "code": "GBIME", "name": "Global IME Bank Limited", "swift": "GLBBNPKA" }
+  ]
+}
